@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/civil_spark_6986), committ
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-12-18 |
-| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-12-18 |
+| [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-12-18 |
 
 <!-- datadriven:index:end -->
 
